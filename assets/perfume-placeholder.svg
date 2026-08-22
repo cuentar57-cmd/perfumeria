@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Perfume">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4efe8"/><stop offset="1" stop-color="#ded2c2"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".88"/><stop offset="1" stop-color="#b99566" stop-opacity=".28"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="700" cy="190" r="190" fill="#fff" opacity=".28"/>
+  <ellipse cx="450" cy="905" rx="220" ry="44" fill="#6f5d49" opacity=".16"/>
+  <g filter="url(#shadow)">
+    <rect x="342" y="265" width="216" height="110" rx="18" fill="#1a1815"/>
+    <rect x="390" y="220" width="120" height="58" rx="10" fill="#b99566"/>
+    <rect x="245" y="360" width="410" height="465" rx="72" fill="url(#glass)" stroke="#fff" stroke-width="7"/>
+    <rect x="278" y="396" width="344" height="394" rx="50" fill="#fff" opacity=".18"/>
+    <rect x="315" y="520" width="270" height="145" rx="6" fill="#f8f5f0" opacity=".94"/>
+    <text x="450" y="575" text-anchor="middle" font-family="Georgia,serif" font-size="28" letter-spacing="8" fill="#171512">ÉLITE</text>
+    <text x="450" y="620" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" letter-spacing="5" fill="#7f7467">PARFUMS</text>
+  </g>
+  <text x="450" y="1010" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" letter-spacing="4" fill="#665d54">IMAGEN DE PRODUCTO</text>
+</svg>
